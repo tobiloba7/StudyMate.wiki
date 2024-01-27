@@ -3,7 +3,7 @@
 - Tofunmi Odusile(ITofunmi)
 - Tobi Ojewale (Tobiloba7)
 
-## Project Materials
+## Project Materials.
 
 | Topic                    | Description                                                  |
 | ------------------------ | ------------------------------------------------------------ |
