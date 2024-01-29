@@ -1,4 +1,4 @@
-# [Project] Team Charter
+# StudyMate Team Charter
 
 > **Instructions**
 >
@@ -15,20 +15,21 @@
 
 ## Goal
 
-[statement of your team's goal]
+Our goal is to create a platform that will allow users to seamlessly organize their study routines, 
+By automatically updating the start and end times for each task, we aim to assist users in managing their time effectively. StudyMate enables users to improve study habits by monitoring their progress through an overview of completed studies and the time taken to complete each study.
 
 ## Project Information
 
-- Project Proposal: [link]
-- Repository: [link]
-- Planning documents: [links]
+- Project Proposal: [https://docs.google.com/document/d/1zjavrINg0A7SXKf0_s6J5yIsh-ElQX7cAtJS38AMFWY/edit]
+- Repository: [(https://github.com/tobiloba7/StudyMate)]
+- Planning documents: [https://docs.google.com/document/d/11YfQFmkOV5Cyg2CoPEN1DSdz-Gir1lgbJuvhpH7duZM/edit?usp=sharing]
 
 ## Processes
 
-- Our team will meet weekly at [day / time]
-- We will meet using [tool]
-- The meetings [have / have not] been added to the calendar
-- We will communicate regularly using [tool(s)]
+- Our team will meet weekly on Tuesdays by 8:15 pm
+- We will meet using Google Meet
+- The meetings have been added to the calendar
+- We will communicate regularly using WhatsApp, Discord and Google-meet
 - We will share documents using GitHub Wiki
 - We will manage our project tasks using GitHub Projects
 
@@ -36,7 +37,7 @@
 
 The sprint lead will...
 
-- [List the responsibilities that the sprint lead will have each week.]
+- Facilitate sprint planning meetings and assign select tasks from the rank list
 - Example: Facilitate sprint planning meetings to select tasks from the product backlog.
 - Example: Submit the weekly Sprint Report to Gradescope before the deadline.
 - Example: Regularly review the sprint board and ensure that all team members are updating tasks.
@@ -66,7 +67,7 @@ The Sprint Lead will rotate each week, according to this schedule:
 
 | Week   | Sprint Lead   |
 | ------ | ------------- |
-| 2      |               |
+| 2      |     Tobi          |
 | 3      |               |
 | 4      |               |
 | 5      |               |
