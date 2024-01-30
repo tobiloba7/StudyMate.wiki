@@ -7,9 +7,9 @@ By automatically updating the start and end times for each task, we aim to assis
 
 ## Project Information
 
-- Project Proposal: [https://docs.google.com/document/d/1zjavrINg0A7SXKf0_s6J5yIsh-ElQX7cAtJS38AMFWY/edit]
-- Repository: [(https://github.com/tobiloba7/StudyMate)]
-- Planning documents: [https://docs.google.com/document/d/11YfQFmkOV5Cyg2CoPEN1DSdz-Gir1lgbJuvhpH7duZM/edit?usp=sharing]
+- Project Proposal: [[Product Requirements Document](https://docs.google.com/document/d/1zjavrINg0A7SXKf0_s6J5yIsh-ElQX7cAtJS38AMFWY/edit)]
+- Repository: [[StudyMate Repository](https://github.com/tobiloba7/StudyMate)]
+- Planning documents: [[Requirement Document](https://docs.google.com/document/d/11YfQFmkOV5Cyg2CoPEN1DSdz-Gir1lgbJuvhpH7duZM/edit?usp=sharing)]
 
 ## Processes
 
