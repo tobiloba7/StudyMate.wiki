@@ -7,7 +7,7 @@
 
 ## Challenges
 
-- While working on the route for completed items page, Tobi noticed that items were not properly linked to each user in the database, which cause different users have items from previous logged in users in their “Completed Itmes” page, We were able to fix this by ensuring that the query to retrieve completed tasks specifically filters by the user's ID. This way, only tasks associated with the current user are displayed on the page.
+- While Tobi worked on the route for completed items page, it was discovered that items were not correctly linked to each user in the database. This resulted in different users seeing items from previously logged-in users on their "Completed Items" page. However, we were able to resolve this issue by implementing a query that specifically filters completed tasks by the user's ID. This ensures that only tasks associated with the current user are displayed on the page.
 - Due to the volume of the week's work, we were not able to complete the styling for the add/edit pages. We will be working on completing this week to ensure similar styling across all pages.
 
 ## Blockers
